@@ -1,0 +1,62 @@
+name: jarvis_arc
+description: "JARVIS × HERMES — Android AI companion that drives a wearable Arc Reactor over BLE."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State management + injection
+  flutter_riverpod: ^2.6.1
+
+  # Routing
+  go_router: ^14.6.2
+
+  # Local persistence. Settings and a bounded event-history ring buffer are small
+  # key/value data, so shared_preferences is the right tool and avoids a SQLite build
+  # dependency on a device we cannot test here. A Drift/SQLite store can be added behind
+  # the same SettingsStore interface if history needs querying later.
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Secure storage for the gateway token (Android Keystore backed)
+  flutter_secure_storage: ^9.2.2
+
+  # BLE central
+  flutter_reactive_ble: ^5.3.1
+
+  # Networking
+  dio: ^5.7.0
+  web_socket_channel: ^3.0.1
+
+  # Voice
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+  record: ^5.1.2
+
+  # Connectivity / device info
+  connectivity_plus: ^6.1.0
+  battery_plus: ^6.0.2
+  permission_handler: ^11.3.1
+
+  # Utils
+  uuid: ^4.5.1
+  collection: ^1.18.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
