@@ -1,5 +1,7 @@
 # JARVIS × HERMES — Android AI Companion + Wearable Arc Reactor
 
+[![Tests](https://github.com/wavindi/jarvis-arc-reactor/actions/workflows/tests.yml/badge.svg)](https://github.com/wavindi/jarvis-arc-reactor/actions/workflows/tests.yml)
+
 A personal AI companion. Your existing **Hermes** agent runs on a VPS; an Android app is its
 voice and body; a wearable **Arc Reactor** (Seeed XIAO ESP32-C3 + WS2812B) is its face.
 

@@ -1,0 +1,4 @@
+# Versions the gateway tests were last run with.
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+httpx==0.29.0
